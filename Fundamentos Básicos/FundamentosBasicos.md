@@ -111,7 +111,55 @@ R= **El Phishing funciona principalmente porque explota la psicología humana y 
 * El comando `"pwd"`, es para ver en que **ruta estas**
 * El comando `"ls"`, es para ver **la lista** y `"ls -i"` es para ver **la lista detallada.**
 
+#### Palabras en inglés: **Failed, Accepted, Login, Session.**
 
+### Día 2 (**Comportamiento normal o raro**)
 
+**Aprender a diferenciar lo normal de lo raro. No todo lo raro es Ataque. Pero todo ataque, empieza viendose raro.**
 
+#### Palabras en inglés: **Error, Marning, Process, System.**
 
+### Día 3 (**Intentos de Acceso y Fuerza Bruta(CONCEPTO)**)
+*Un **Ataque de Fuerza Bruta**, no es un **Evento**, es **muchos intentos fallidos en poco tiempo.***
+**UN ATAQUE NO ES UN INTENTO, ES UN PATRON**
+
+#### Palabras en inglés: **Failed, Invalid, User, Authentication.**
+
+### Día 4 (**¿Qué es una alerta y de donde sale?**)
+*Una **alerta NO es un ataque.** Es una **Señal de que algo merece atención***
+**Evento → Log → Regla → Alerta → Analista**
+
+#### Palabras en inglés: **Alert, Event, Rule, Suspicious.**
+
+### Día 5 (**¿Qué hace un SOC con una Alerta?**)
+**Alerta → Revisión → Contexto → Decisión → Acción Eso es el corazón del SOC**
+
+*El **SOC no improvisa, sigue procesos - Analizar, Detectar, Accionar, Bloquear.***
+
+#### Palabras en Inglés: **Review, Context, Decision, Action**
+
+### Día 6 (REPASO INTEGRADO (PENSAMIENTO SOC))
+*Una **alerta**, no es un ataque confirmado. Viene de **Logs(auth.log)***
+
+**Cantidad de Intentos → Tiempo → Usuario → Horario**
+**¿Normal? → ¿Error de usuario? → ¿Automatizado?**
+**¿Cerrar? → ¿Observar? → ¿Escalar?**
+
+#### Palabras en Inglés: **Alert, Review, Suspicious, Incident.**
+
+## Semana 3
+
+### Día 1 (**¿Qué es un INCIDENTE de seguridad**)
+*Aprender a diferenciar **EVENTO, ALERTA E INCIDENTE.***
+
+##### Regla de ORO SOC:
+```
+Evento = Login fallido
+Alerta = 20 Logins fallidos
+Incidente = Acceso no autorizado confirmado
+```
+
+**NO TODO INCIDENTE EMPIEZA COMO ALERTA**
+**NO TODA LA ALERTA TERMINA EN INCIDENTE**
+
+*"Un SOC no persigue ataques, protege procesos."*
